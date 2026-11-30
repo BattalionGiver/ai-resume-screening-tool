@@ -8,9 +8,9 @@
 
 <br/><br/>
 
-<a href="https://share.google/Uh6X8EuEnipsY6BLR"><img src="https://img.shields.io/badge/GET_THE_TOOL-E3B86B?style=for-the-badge&logo=googledrive&logoColor=172033&labelColor=245B64" height="45" alt="Get the tool" /></a>
+<a href="https://share.google/ABooq2RCKTKj9JvLR"><img src="https://img.shields.io/badge/GET_THE_TOOL-E3B86B?style=for-the-badge&logo=googledrive&logoColor=172033&labelColor=245B64" height="45" alt="Get the tool" /></a>
 &nbsp;
-<a href="https://share.google/Uh6X8EuEnipsY6BLR"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-245B64?style=for-the-badge&logo=github&logoColor=white&labelColor=172033" height="45" alt="Explore project" /></a>
+<a href="https://share.google/ABooq2RCKTKj9JvLR"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-245B64?style=for-the-badge&logo=github&logoColor=white&labelColor=172033" height="45" alt="Explore project" /></a>
 
 <br/><br/>
 
@@ -104,7 +104,7 @@ flowchart LR
 
 ### One destination. Your next step starts here.
 
-<a href="https://share.google/Uh6X8EuEnipsY6BLR"><img src="https://img.shields.io/badge/⬇_DOWNLOAD_AI_RESUME_SCREENING_TOOL-E3B86B?style=for-the-badge&labelColor=245B64" height="54" alt="Download AI Resume Screening Tool" /></a>
+<a href="https://share.google/ABooq2RCKTKj9JvLR"><img src="https://img.shields.io/badge/⬇_DOWNLOAD_AI_RESUME_SCREENING_TOOL-E3B86B?style=for-the-badge&labelColor=245B64" height="54" alt="Download AI Resume Screening Tool" /></a>
 
 </div>
 
@@ -166,7 +166,7 @@ Use the download button at the top of this README or the button below to visit t
 
 <div align="center">
 
-<a href="https://share.google/Uh6X8EuEnipsY6BLR"><img src="https://img.shields.io/badge/EXPLORE_AI_RESUME_SCREENING_TOOL-245B64?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=172033" height="50" alt="Explore AI Resume Screening Tool" /></a>
+<a href="https://share.google/ABooq2RCKTKj9JvLR"><img src="https://img.shields.io/badge/EXPLORE_AI_RESUME_SCREENING_TOOL-245B64?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=172033" height="50" alt="Explore AI Resume Screening Tool" /></a>
 
 <br/><br/>
 
